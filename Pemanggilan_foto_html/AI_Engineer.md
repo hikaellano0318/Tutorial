@@ -1,7 +1,7 @@
-Tema : Pemanggilan Foto Pada HTML 
-Masalah : Tidak dapat menampilkan foto saat di run atau saat di buka
-Kategori : Basic, Masalah umum
-Tools : [ChatGPT](https://chatgpt.com/)
+* Tema : Pemanggilan Foto Pada HTML
+* Masalah : Tidak dapat menampilkan foto saat di run atau saat di buka
+* Kategori : Basic, Masalah umum
+* Tools : [ChatGPT](https://chatgpt.com/)
 
 Masalah kalian adalah dimana saat kalian megirimkan aset atau file barupa foto entah itu berformat **.png** **.jpg** **.jpeg** kepada AI dan setelah di buatkan suatu project foto atau gambar sering tidak munculkan??? itu **bukan salah AI** itu adalah murni **kesalahan kalian sendiri** dimana ada beberapa kesalahan dalam pemahaman dari **Basic Pemrograman** dan mungkin kesalahan dari segi **Pemahaman AI** ini adalah asumsi dan tebakan, **Maybee..** Oke disini aku akan membantunya dengan beberapa cara 
 
