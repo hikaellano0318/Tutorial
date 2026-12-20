@@ -81,7 +81,7 @@ proyek/  (folder)
 
 begini gambaran kasarnya : 
 
-![alt text](image.png)
+![alt text](img/image.png)
 
 dimana ini adalah gambaran terstruktur dari folder Code, lalu isi manual 
 
